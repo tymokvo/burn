@@ -9,7 +9,7 @@ authors = [
     "The Burn Community",
 ]
 language = "en"
-multilingual = false
+# multilingual = false
 src = "src"
 title = "The Burn Contributor Book 🔥"
 
